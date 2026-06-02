@@ -1,0 +1,9 @@
+.git
+.env
+.idea
+.vscode
+var/cache
+var/log
+vendor
+node_modules
+docker-compose.override.yml

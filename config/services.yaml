@@ -1,0 +1,15 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+
+  App\:
+    resource: '../src/'
+
+  App\Service\Database:
+    arguments:
+      $host: '%env(POSTGRES_HOST)%'
+      $port: '%env(int:POSTGRES_PORT)%'
+      $database: '%env(POSTGRES_DB)%'
+      $user: '%env(POSTGRES_USER)%'
+      $password: '%env(POSTGRES_PASSWORD)%'
